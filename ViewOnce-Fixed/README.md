@@ -1,5 +1,5 @@
 # View-Once Decrypt (@dnuzi/baileys)
-Credits: **DanuZz** | Team: **MovaNest Tm** | github.com/dnuzi | danuz.top
+Credits: **DanuZz** | Team: **MovaNest Tm** | github.com/dnuzi | dnuz.top
 
 Install: `npm i` then `npm start` (enter your number, link with the pairing code).
 
