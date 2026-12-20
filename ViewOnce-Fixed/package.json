@@ -1,0 +1,14 @@
+{
+  "name": "viewonce-decrypt",
+  "version": "1.0.0",
+  "description": "View-once decrypt for @dnuzi/baileys. Credits: DanuZz | MovaNest Tm",
+  "author": "DanuZz (MovaNest Tm)",
+  "license": "MIT",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@dnuzi/baileys": "latest",
+    "pino": "^8.17.2"
+  }
+}
